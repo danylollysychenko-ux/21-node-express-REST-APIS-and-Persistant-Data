@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:3000
+
+GET {{baseUrl}}/students
+###
+
+POST {{baseUrl}}/students
+Content-Type: application/json
+
+{
+    "first_name": "",
+    "last_name": "Hanks",
+    "grade_level": 11
+}
+
+###
+PATCH {{baseUrl}}/students/11
+Content-Type: application/json
+
+{"grade_level": 12}
+
+###
+PATCH {{baseUrl}}/students/11
+Content-Type: application/json
+
+{"first_name": "Hanky", "last_name": "Panky"}
+
+###
+DELETE {{baseUrl}}/students/11

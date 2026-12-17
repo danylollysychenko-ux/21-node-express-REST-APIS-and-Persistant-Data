@@ -1,0 +1,62 @@
+[
+    {
+        "student_id": 1,
+        "first_name": "Alex",
+        "last_name": "Smith",
+        "grade_level": 10
+    },
+    {
+        "student_id": 2,
+        "first_name": "Jordan",
+        "last_name": "Johnson",
+        "grade_level": 11
+    },
+    {
+        "student_id": 3,
+        "first_name": "Taylor",
+        "last_name": "Williams",
+        "grade_level": 12
+    },
+    {
+        "student_id": 4,
+        "first_name": "Morgan",
+        "last_name": "Brown",
+        "grade_level": 11
+    },
+    {
+        "student_id": 5,
+        "first_name": "Casey",
+        "last_name": "Davis",
+        "grade_level": 10
+    },
+    {
+        "student_id": 6,
+        "first_name": "Riley",
+        "last_name": "Miller",
+        "grade_level": 12
+    },
+    {
+        "student_id": 7,
+        "first_name": "Cameron",
+        "last_name": "Wilson",
+        "grade_level": 10
+    },
+    {
+        "student_id": 8,
+        "first_name": "Drew",
+        "last_name": "Anderson",
+        "grade_level": 11
+    },
+    {
+        "student_id": 9,
+        "first_name": "Parker",
+        "last_name": "Thomas",
+        "grade_level": 12
+    },
+    {
+        "student_id": 10,
+        "first_name": "Reese",
+        "last_name": "Jackson",
+        "grade_level": 10
+    }
+]
